@@ -6,8 +6,18 @@
         <sourceOutputDir name="target/generated-sources/annotations" />
         <sourceTestOutputDir name="target/generated-test-sources/test-annotations" />
         <outputRelativeToContentRoot value="true" />
-        <module name="actividad1" />
         <module name="Actividad2" />
+        <module name="calculadora" />
+        <module name="actividad1" />
+      </profile>
+      <profile name="Annotation profile for jpa" enabled="true">
+        <sourceOutputDir name="target/generated-sources/annotations" />
+        <sourceTestOutputDir name="target/generated-test-sources/test-annotations" />
+        <outputRelativeToContentRoot value="true" />
+        <processorPath useClasspath="false">
+          <entry name="$MAVEN_REPOSITORY$/org/projectlombok/lombok/1.18.48/lombok-1.18.48.jar" />
+        </processorPath>
+        <module name="jpa" />
       </profile>
     </annotationProcessing>
     <bytecodeTargetLevel>
@@ -34,8 +44,10 @@
       <module name="actividad4" options="-parameters" />
       <module name="actividad5" options="-parameters" />
       <module name="actividad6" options="-parameters" />
+      <module name="calculadora" options="-parameters" />
       <module name="catalogoproductos" options="-parameters" />
       <module name="examen" options="-parameters" />
+      <module name="jpa" options="-parameters" />
       <module name="practica" options="-parameters" />
       <module name="reto1" options="-parameters" />
       <module name="reto2" options="-parameters" />
