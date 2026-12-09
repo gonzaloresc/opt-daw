@@ -17,6 +17,7 @@
         <processorPath useClasspath="false">
           <entry name="$MAVEN_REPOSITORY$/org/projectlombok/lombok/1.18.48/lombok-1.18.48.jar" />
         </processorPath>
+        <module name="actividad4" />
         <module name="act2" />
         <module name="jpa" />
       </profile>
@@ -24,7 +25,6 @@
     <bytecodeTargetLevel>
       <module name="actividad2" target="21" />
       <module name="actividad3" target="21" />
-      <module name="actividad4" target="21" />
       <module name="actividad5" target="21" />
       <module name="actividad6" target="21" />
       <module name="catalogoproductos" target="21" />
