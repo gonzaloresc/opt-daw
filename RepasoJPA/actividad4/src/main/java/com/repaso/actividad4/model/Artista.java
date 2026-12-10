@@ -2,7 +2,7 @@ package com.repaso.actividad4.model;
 
 import jakarta.persistence.Entity;
 import jakarta.persistence.Id;
-import jdk.jfr.events.CertificateId;
+
 
 
 @Entity

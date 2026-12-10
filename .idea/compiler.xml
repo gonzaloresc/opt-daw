@@ -10,7 +10,7 @@
         <module name="calculadora" />
         <module name="actividad1" />
       </profile>
-      <profile name="Annotation profile for jpa" enabled="true">
+      <profile name="Annotation profile for ej2" enabled="true">
         <sourceOutputDir name="target/generated-sources/annotations" />
         <sourceTestOutputDir name="target/generated-test-sources/test-annotations" />
         <outputRelativeToContentRoot value="true" />
@@ -19,9 +19,10 @@
         </processorPath>
         <module name="jpa" />
         <module name="actividad1 (1) (com.repaso)" />
+        <module name="ej2" />
         <module name="actividad4" />
-        <module name="act2" />
         <module name="ej1" />
+        <module name="act2" />
       </profile>
     </annotationProcessing>
     <bytecodeTargetLevel>
@@ -52,6 +53,7 @@
       <module name="calculadora" options="-parameters" />
       <module name="catalogoproductos" options="-parameters" />
       <module name="ej1" options="-parameters" />
+      <module name="ej2" options="-parameters" />
       <module name="examen" options="-parameters" />
       <module name="jpa" options="-parameters" />
       <module name="practica" options="-parameters" />
