@@ -33,7 +33,7 @@ public class CapturaService {
         Entrenador entrenador = entrenadorRepository.findById(dto.getEntrenadorId())
                 .orElseThrow(() -> new RecursoNoEncontradoException("El entrenador no existe"));
 
-        Pokemon pokemon = pokemonRepository.findById(dto.getEntrenadorId())
+        Pokemon pokemon = pokemonRepository.findById(dto.getPokemonId())
                 .orElseThrow(() -> new RecursoNoEncontradoException("El pokemon no existe"));
 
         if (capturaRepository.countByEntrenadorId(dto.getEntrenadorId()) >= 6){
@@ -49,22 +49,27 @@ public class CapturaService {
         return convertirDTO(capturaRepository.save(captura));
     }
 
-    public List<CapturaResponseDto> capturasEntrenador(Long EntrenadorId){
+    public List<CapturaResponseDto> capturasEntrenador(Long entrenadorId){
 
-        if (!entrenadorRepository.existsById(EntrenadorId)){
+        if (!entrenadorRepository.existsById(entrenadorId)){
             throw new RecursoNoEncontradoException("El entrenador no existe");
         }
 
         List<CapturaResponseDto> respuesta = new ArrayList<>();
-        for (Captura c : capturaRepository.findByEntrenadorId(EntrenadorId)){
+        for (Captura c : capturaRepository.findByEntrenadorId(entrenadorId)){
             respuesta.add(convertirDTO(c));
         }
 
         return respuesta;
     }
 
-    public Long contarCapturas(Long EntrenadorId){
-        return capturaRepository.countByEntrenadorId(EntrenadorId);
+    public Long contarCapturas(Long entrenadorId){
+
+        if (!entrenadorRepository.existsById(entrenadorId)){
+            throw new RecursoNoEncontradoException("El entrenador no existe");
+        }
+
+        return capturaRepository.countByEntrenadorId(entrenadorId);
     }
 
     private CapturaResponseDto convertirDTO(Captura captura){
